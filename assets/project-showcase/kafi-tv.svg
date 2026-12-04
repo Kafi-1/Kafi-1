@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">KAFI TV — KaFi Project</title>
+  <desc id="desc">Live TV and media playback experience</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B2E24"/><stop offset="1" stop-color="#17211D"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D6B66D"/><stop offset="1" stop-color="#F5E4B4"/></linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#F5F0E6" stroke-opacity=".055" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="620" rx="34" fill="url(#bg)"/>
+  <rect width="1200" height="620" rx="34" fill="url(#grid)"/>
+  <circle cx="1030" cy="110" r="210" fill="#435B4A" opacity=".28"/>
+  <circle cx="1030" cy="110" r="145" fill="none" stroke="#D6B66D" stroke-opacity=".35" stroke-width="2"/>
+  <circle cx="1030" cy="110" r="105" fill="none" stroke="#D6B66D" stroke-opacity=".2" stroke-width="2"/>
+  <path d="M0 500C250 430 420 650 720 520S1030 420 1200 470V620H0Z" fill="#435B4A" opacity=".22"/>
+  <rect x="76" y="72" width="10" height="476" rx="5" fill="url(#gold)"/>
+  <text x="122" y="132" fill="#D6B66D" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" letter-spacing="5">KAFI  /  SELECTED PROJECT</text>
+  <text x="122" y="300" fill="#F5F0E6" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="700" letter-spacing="1">KAFI TV</text>
+  <text x="126" y="365" fill="#D6B66D" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" letter-spacing="3">NATIVE ANDROID MEDIA APP</text>
+  <text x="126" y="430" fill="#F5F0E6" opacity=".88" font-family="Arial,Helvetica,sans-serif" font-size="25">Live TV and media playback experience</text>
+  <text x="126" y="510" fill="#BFCFC4" font-family="Arial,Helvetica,sans-serif" font-size="19">Kotlin  •  Media3  •  Android</text>
+  <text x="1080" y="550" text-anchor="end" fill="#D6B66D" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="4">BUILD WITH PURPOSE</text>
+</svg>

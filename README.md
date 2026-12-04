@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B2E24&height=190&section=header&text=Md%20Abdullah%20Al%20Kafi&fontSize=42&fontColor=F5F0E6&fontAlignY=42&desc=STUDENT%20%20%E2%80%A2%20%20DEVELOPER%20%20%E2%80%A2%20%20TECH%20ENTHUSIAST&descSize=13&descAlignY=68&descColor=D6B66D" width="100%" alt="Md Abdullah Al Kafi — GitHub profile header" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B2E24&height=205&section=header&text=Md%20Abdullah%20Al%20Kafi&fontSize=42&fontColor=F5F0E6&fontAlignY=40&desc=STUDENT%20%20%E2%80%A2%20%20SOFTWARE%20DEVELOPER%20%20%E2%80%A2%20%20TECH%20ENTHUSIAST&descSize=13&descAlignY=67&descColor=D6B66D" width="100%" alt="Md Abdullah Al Kafi — Student, Software Developer and Tech Enthusiast" />
 
 <br/>
 
@@ -10,78 +10,150 @@
 
 <br/><br/>
 
-*Building useful digital products — from web experiences to native Android apps.*
+**Building practical software for the web and Android.**  
+*Focused on useful products, thoughtful engineering, and continuous improvement.*
 
 </div>
 
 ---
 
-## About
+## Profile
 
-Hi, I'm **Md Abdullah Al Kafi** — a student, developer, and technology enthusiast from Bangladesh.
+Hello! I'm **Md Abdullah Al Kafi**, a student and software developer from **Bangladesh**.
 
-I enjoy turning ideas into practical software. My work spans **web development, native Android applications, Firebase-powered systems, APIs, automation, and streaming/media applications**. I care about useful features, clear interfaces, maintainable code, and solutions that can run reliably with limited resources.
+I build and experiment with digital products across **web development, native Android, backend integrations, and media applications**. I enjoy taking an idea from an initial concept to a working product: understanding the requirements, planning the structure, implementing the features, testing real-world behaviour, and improving the experience over time.
 
-I'm continuously learning, experimenting, and shipping projects. I also use mobile-first development workflows and GitHub Actions to build and maintain software.
+My development interests sit at the intersection of product thinking and practical engineering. I value software that is functional, maintainable, responsive, and efficient—not just visually appealing.
 
-> **My approach:** Understand the problem first. Build the simplest reliable solution. Keep improving it.
+- **Primary interests:** Web development, native Android, Firebase, APIs, and software tooling.
+- **Development approach:** Build, test, review, improve, and document.
+- **Current environment:** Mobile-first development workflows, with cloud-based builds and automation where practical.
+- **Portfolio:** [kafi.dev.bd](https://kafi.dev.bd)
 
-## What I Work On
+## Engineering Focus
 
-- **Web development:** Responsive websites and web applications using HTML, CSS, and JavaScript.
-- **Android development:** Native Android apps with Kotlin and Java, including media-focused applications.
-- **Backend & data:** Firebase Authentication, Cloud Firestore, Realtime Database, and API integrations.
-- **Media technology:** IPTV concepts, playlist handling, HLS playback, and media app architecture.
-- **Automation & delivery:** GitHub Actions, build workflows, deployment, and practical developer tooling.
-- **Web infrastructure:** Domains, DNS, hosting, SEO, and application integration.
+| Area | What I work with |
+|:--|:--|
+| **Web development** | Responsive interfaces, semantic HTML, modern CSS, JavaScript functionality, and PHP-based projects. |
+| **Native Android** | Kotlin and Java application development, Android UI, app structure, and media-focused features. |
+| **Backend & integration** | Firebase Authentication, Cloud Firestore, Realtime Database, REST API integration, and JSON data handling. |
+| **Media applications** | IPTV workflows, M3U playlists, HLS streams, Android Media3, and playback integration concepts. |
+| **Automation & delivery** | GitHub Actions, automated build workflows, repository management, and deployment processes. |
+| **Web infrastructure** | Domains, DNS configuration, hosting, SSL, SEO fundamentals, and website deployment. |
 
-## Technology
+## Technology Stack
 
 <div align="center">
 
-**Languages & Web**
+**Languages**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,php,java,kotlin" alt="HTML, CSS, JavaScript, PHP, Java and Kotlin" />
 
-**Platforms & Tools**
+**Platforms, Frameworks & Tools**
 
-<img src="https://skillicons.dev/icons?i=firebase,git,github,githubactions,android,vercel" alt="Firebase, Git, GitHub, GitHub Actions, Android and Vercel" />
+<img src="https://skillicons.dev/icons?i=firebase,android,git,github,githubactions,vercel" alt="Firebase, Android, Git, GitHub, GitHub Actions and Vercel" />
 
 </div>
 
-Also exploring and working with REST APIs, Firebase services, Android Media3, SEO, web infrastructure, and automation.
+### Technologies in Practice
+
+- **Frontend:** HTML5, CSS3, JavaScript, responsive layouts, and browser APIs.
+- **Android:** Kotlin, Java, Android SDK concepts, and Android Media3.
+- **Backend services:** Firebase Authentication, Firestore, Realtime Database, and external APIs.
+- **Data & integration:** JSON, HTTP requests, REST conventions, and playlist formats such as M3U.
+- **Developer workflow:** Git, GitHub, GitHub Actions, code review, and release automation.
+- **Deployment & discovery:** GitHub Pages, Vercel, DNS, SSL, and search-engine optimization.
+
+*This stack reflects technologies I use or actively explore; it is not a claim of equal expertise in every tool.*
 
 ## Selected Projects
 
-| Project | What it is | Links |
-|:--|:--|:--|
-| **Kafi Developer Portfolio** | My personal developer profile and project showcase. | [Website](https://kafi.dev.bd) |
-| **Kafi TV** | Android-focused TV and media streaming application. | [Project repository](https://github.com/Kafi-1/kafi_tv-repo) |
-| **Hafezy Quran** | An offline-friendly Quran reading experience with a Mushaf-focused interface. | [Website](https://hafezyquran.org.bd) · [Source](https://github.com/Kafi-1/hafezy-quran) |
-| **Chip Mine** | A web product and platform project. | [Website](https://chipmine.new.tg) · [Source](https://github.com/Chipmine/Chip-mine) |
-| **BirthdayBox** | Shareable digital birthday and greeting cards. | [Website](https://birthdaybox.xyz.ci) · [Source](https://github.com/Kafi-1/Birthday-card) |
-| **Chilmari E-Shop** | An e-commerce project built around local shopping and online storefront workflows. | [Website](https://chilmarieshop.top) |
-| **GrabTube** | A media utility project. | [Source](https://github.com/Kafi-1/GrabTube) |
+A selection of projects that represent my interests in product development, Android, web platforms, and practical software.
 
-*Project details and availability may evolve as development continues.*
+### 1. Kafi Developer Portfolio
+**Personal portfolio · Web**
 
-## Currently Learning & Exploring
+My developer portfolio and central project showcase. It presents my profile, technical interests, selected work, and ways to connect.
 
-- Improving Kotlin and modern native Android development.
-- Building reliable app architectures and practical API integrations.
-- Better application performance, security, and maintainability.
-- Clean UI/UX and accessible, responsive web interfaces.
-- Automation that makes development and release workflows simpler.
+- Website: [kafi.dev.bd](https://kafi.dev.bd)
 
-## Principles
+### 2. Kafi TV
+**Native Android · Media application**
 
-- **Function over decoration** — interfaces should be attractive and genuinely usable.
-- **Keep it maintainable** — readable code and clear structure matter.
-- **Build for real constraints** — performance and resource efficiency are part of good engineering.
-- **Learn by shipping** — practical projects are a core part of how I grow.
-- **Be honest about progress** — no inflated metrics or claims; let the work speak.
+An Android-focused television and media application project. My work in this area explores media app structure, playback experiences, playlist-based content, and compatibility across Android devices.
 
-## Connect
+- Repository: [Kafi-1/kafi_tv-repo](https://github.com/Kafi-1/kafi_tv-repo)
+
+### 3. Hafezy Quran
+**Android · Islamic application**
+
+A Quran reading project focused on an accessible Mushaf-style experience, with offline-first usage as an important product goal.
+
+- Website: [hafezyquran.org.bd](https://hafezyquran.org.bd)
+- Repository: [Kafi-1/hafezy-quran](https://github.com/Kafi-1/hafezy-quran)
+
+### 4. Chip Mine
+**Web platform · Product development**
+
+A web platform project involving product presentation, web application workflows, and platform development.
+
+- Website: [chipmine.new.tg](https://chipmine.new.tg)
+- Repository: [Chipmine/Chip-mine](https://github.com/Chipmine/Chip-mine)
+
+### 5. BirthdayBox
+**Web application · Shareable digital cards**
+
+A lightweight web project for creating and sharing personalized birthday and greeting-card experiences through shareable links.
+
+- Website: [birthdaybox.xyz.ci](https://birthdaybox.xyz.ci)
+- Repository: [Kafi-1/Birthday-card](https://github.com/Kafi-1/Birthday-card)
+
+### 6. Chilmari E-Shop
+**E-commerce · Web**
+
+An e-commerce project exploring online storefront workflows, product discovery, and a shopping experience designed around a broad product catalogue.
+
+- Website: [chilmarieshop.top](https://chilmarieshop.top)
+
+### 7. GrabTube
+**Media utility · Android/software project**
+
+A media utility project focused on exploring media-related workflows and application functionality.
+
+- Repository: [Kafi-1/GrabTube](https://github.com/Kafi-1/GrabTube)
+
+---
+
+## How I Approach Development
+
+1. **Understand the problem** — identify the user need, constraints, and expected behaviour before implementation.
+2. **Plan the structure** — choose an appropriate architecture and keep the solution as simple as the requirements allow.
+3. **Build the core functionality** — prioritize working features, predictable behaviour, and a usable interface.
+4. **Test and review** — check edge cases, integration points, performance, and errors.
+5. **Ship and improve** — use version control and automation where possible, then iterate based on what needs improvement.
+
+## Engineering Principles
+
+- **Functionality first:** every interface element should have a purpose and work as expected.
+- **Maintainable code:** prefer clear naming, consistent structure, and understandable implementation.
+- **Resource awareness:** consider performance, device limitations, network conditions, and practical deployment costs.
+- **Honest documentation:** describe what a project does without inflated claims or invented metrics.
+- **Continuous learning:** learn through building, debugging, reviewing, and refining real projects.
+
+## Current Learning Goals
+
+- Deepening Kotlin and native Android development.
+- Improving application architecture and maintainable code organization.
+- Building more reliable API and Firebase integrations.
+- Strengthening debugging, testing, performance, and security practices.
+- Refining modern web UI/UX and accessibility.
+- Improving CI/CD and automated application build workflows.
+
+## Collaboration
+
+I'm interested in collaborating on practical software projects, learning from other developers, and contributing to products that solve real problems.
+
+If you have an idea, a useful project, or an opportunity to build something together, feel free to reach out.
 
 <div align="center">
 
@@ -92,8 +164,8 @@ Also exploring and working with REST APIs, Firebase services, Android Media3, SE
 
 <br/><br/>
 
-*Open to meaningful collaboration, learning, and building useful products together.*
+*Thanks for visiting my profile. Let's build something useful.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0B2E24&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B2E24&height=105&section=footer" width="100%" alt="" />
 
 </div>

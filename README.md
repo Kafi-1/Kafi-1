@@ -64,13 +64,18 @@ Learn continuously. Build practically. Improve consistently.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Kafi-1&show_icons=true&hide_border=true&bg_color=F5F0E6&title_color=0B2E24&text_color=435B4A&icon_color=D6B66D&rank_icon=github" height="165" alt="GitHub account statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kafi-1&layout=compact&hide_border=true&bg_color=F5F0E6&title_color=0B2E24&text_color=435B4A" height="165" alt="Most used programming languages" />
+<img src="https://img.shields.io/github/followers/Kafi-1?label=Followers&style=for-the-badge&color=0B2E24&labelColor=17211D" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/Kafi-1?affiliations=OWNER%2CCOLLABORATOR&label=Stars&style=for-the-badge&color=435B4A&labelColor=17211D" alt="GitHub stars" />
+<img src="https://img.shields.io/github/repo-size/Kafi-1/Kafi-1?label=Profile%20Repo&style=for-the-badge&color=D6B66D&labelColor=17211D" alt="Profile repository size" />
+
+<br/><br/>
+
+<a href="https://github.com/Kafi-1?tab=repositories"><img src="https://img.shields.io/badge/Explore-Public%20Repositories-0B2E24?style=for-the-badge&logo=github&logoColor=F5F0E6" alt="Explore public repositories" /></a>
+<a href="https://github.com/Kafi-1"><img src="https://img.shields.io/badge/Profile-Kafi--1-435B4A?style=for-the-badge&logo=github&logoColor=F5F0E6" alt="Kafi GitHub profile" /></a>
 
 </div>
 
-> These cards are generated from public GitHub data. Language percentages reflect detected repository code, not total time spent coding.
-
+> These live badges read public GitHub repository/profile metadata. I removed the unreliable shared stats-card endpoint so this section does not depend on its paused public deployment.
 ---
 
 ## 03 / What I Do
@@ -245,17 +250,18 @@ A selection of projects across web, Android, media, productivity, and creative d
 
 ## 07.5 / Project Showcase
 
-A visual shortcut to selected source repositories. Open a card to explore its code, documentation, and activity.
+A visual shortcut to selected source repositories. Each preview is served by GitHub's own Open Graph image endpoint rather than a third-party stats-card generator.
 
 <div align="center">
 
-<a href="https://github.com/Kafi-1/kafi_tv-repo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kafi-1&repo=kafi_tv-repo&hide_border=true&bg_color=F5F0E6&title_color=0B2E24&text_color=435B4A&icon_color=D6B66D" width="49%" alt="Kafi TV repository card" /></a>
-<a href="https://github.com/Kafi-1/hafezy-quran"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kafi-1&repo=hafezy-quran&hide_border=true&bg_color=F5F0E6&title_color=0B2E24&text_color=435B4A&icon_color=D6B66D" width="49%" alt="Hafezy Quran repository card" /></a>
-<a href="https://github.com/Chipmine/Chip-mine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Chipmine&repo=Chip-mine&hide_border=true&bg_color=F5F0E6&title_color=0B2E24&text_color=435B4A&icon_color=D6B66D" width="49%" alt="Chip Mine repository card" /></a>
-<a href="https://github.com/Kafi-1/Birthday-card"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kafi-1&repo=Birthday-card&hide_border=true&bg_color=F5F0E6&title_color=0B2E24&text_color=435B4A&icon_color=D6B66D" width="49%" alt="BirthdayBox repository card" /></a>
+<a href="https://github.com/Kafi-1/kafi_tv-repo"><img src="https://opengraph.githubassets.com/1/Kafi-1/kafi_tv-repo" width="49%" alt="Kafi TV repository preview" /></a>
+<a href="https://github.com/Kafi-1/hafezy-quran"><img src="https://opengraph.githubassets.com/1/Kafi-1/hafezy-quran" width="49%" alt="Hafezy Quran repository preview" /></a>
+<a href="https://github.com/Chipmine/Chip-mine"><img src="https://opengraph.githubassets.com/1/Chipmine/Chip-mine" width="49%" alt="Chip Mine repository preview" /></a>
+<a href="https://github.com/Kafi-1/Birthday-card"><img src="https://opengraph.githubassets.com/1/Kafi-1/Birthday-card" width="49%" alt="BirthdayBox repository preview" /></a>
 
 </div>
 
+[Browse all repositories](https://github.com/Kafi-1?tab=repositories)
 ---
 
 ## 08 / Beyond Coding

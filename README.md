@@ -269,11 +269,13 @@ These are the areas I am actively exploring and the direction I want to keep dev
 
 ## 11 / GitHub Activity
 
-### GitHub Trophies
+### GitHub Profile Highlights
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Kafi-1&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" width="100%" />
+<img src="https://img.shields.io/github/followers/Kafi-1?label=Followers&style=for-the-badge&color=0B2E24&labelColor=17211D" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/Kafi-1?affiliations=OWNER%2CCOLLABORATOR&label=Stars&style=for-the-badge&color=435B4A&labelColor=17211D" alt="GitHub stars" />
+<img src="https://img.shields.io/badge/PROFILE-GitHub-0B2E24?style=for-the-badge&logo=github&logoColor=F5F0E6" alt="GitHub profile" />
 
 </div>
 
@@ -281,7 +283,7 @@ These are the areas I am actively exploring and the direction I want to keep dev
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kafi-1&bg_color=F5F0E6&color=0B2E24&line=435B4A&point=D6B66D&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Kafi-1&bg_color=F5F0E6&color=0B2E24&line=435B4A&point=D6B66D&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" width="100%" />
 
 </div>
 

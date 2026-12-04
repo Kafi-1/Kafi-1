@@ -1,171 +1,209 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B2E24&height=205&section=header&text=Md%20Abdullah%20Al%20Kafi&fontSize=42&fontColor=F5F0E6&fontAlignY=40&desc=STUDENT%20%20%E2%80%A2%20%20SOFTWARE%20DEVELOPER%20%20%E2%80%A2%20%20TECH%20ENTHUSIAST&descSize=13&descAlignY=67&descColor=D6B66D" width="100%" alt="Md Abdullah Al Kafi — Student, Software Developer and Tech Enthusiast" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B2E24&height=220&section=header&text=Md%20Abdullah%20Al%20Kafi&fontSize=44&fontColor=F5F0E6&fontAlignY=38&desc=WEB%20DEVELOPER%20%20%E2%80%A2%20%20ANDROID%20DEVELOPER%20%20%E2%80%A2%20%20TECH%20CREATOR&descSize=13&descAlignY=65&descColor=D6B66D" width="100%" alt="Md Abdullah Al Kafi" />
 
 <br/>
 
-<a href="https://kafi.dev.bd"><img src="https://img.shields.io/badge/Portfolio-kafi.dev.bd-0B2E24?style=for-the-badge&logo=googlechrome&logoColor=F5F0E6" alt="Portfolio" /></a>
-<a href="mailto:me@kafi.dev.bd"><img src="https://img.shields.io/badge/Email-Contact-D6B66D?style=for-the-badge&logo=gmail&logoColor=0B2E24" alt="Email" /></a>
-<a href="https://github.com/Kafi-1"><img src="https://img.shields.io/badge/GitHub-Kafi--1-17211D?style=for-the-badge&logo=github&logoColor=F5F0E6" alt="GitHub" /></a>
+<a href="https://kafi.dev.bd"><img src="https://img.shields.io/badge/PORTFOLIO-kafi.dev.bd-0B2E24?style=for-the-badge&logo=googlechrome&logoColor=F5F0E6" /></a>
+<a href="mailto:me@kafi.dev.bd"><img src="https://img.shields.io/badge/EMAIL-LET'S_TALK-D6B66D?style=for-the-badge&logo=gmail&logoColor=0B2E24" /></a>
+<a href="https://github.com/Kafi-1"><img src="https://img.shields.io/badge/GITHUB-KAFI--1-17211D?style=for-the-badge&logo=github&logoColor=F5F0E6" /></a>
 
 <br/><br/>
 
-**Building practical software for the web and Android.**  
-*Focused on useful products, thoughtful engineering, and continuous improvement.*
+### Turning ideas into digital experiences.
+
+*Web • Native Android • UI/UX • Game Experiments • Cloud & Deployment*
 
 </div>
 
 ---
 
-## Profile
+## 01 / About Me
 
-Hello! I'm **Md Abdullah Al Kafi**, a student and software developer from **Bangladesh**.
+I'm **Md Abdullah Al Kafi**, a student, developer, and technology enthusiast from **Bangladesh**.
 
-I build and experiment with digital products across **web development, native Android, backend integrations, and media applications**. I enjoy taking an idea from an initial concept to a working product: understanding the requirements, planning the structure, implementing the features, testing real-world behaviour, and improving the experience over time.
+I explore the full journey of building digital products—from interface design and frontend development to application logic, backend integration, deployment, and ongoing improvement. I work across **websites, native Android apps, media applications, small game projects, and visual design**.
 
-My development interests sit at the intersection of product thinking and practical engineering. I value software that is functional, maintainable, responsive, and efficient—not just visually appealing.
+I enjoy recreating website layouts and user experiences, building practical tools, experimenting with new technologies, and finding ways to ship projects with limited resources. My focus is not tied to one platform: I like understanding how different parts of a product work together.
 
-- **Primary interests:** Web development, native Android, Firebase, APIs, and software tooling.
-- **Development approach:** Build, test, review, improve, and document.
-- **Current environment:** Mobile-first development workflows, with cloud-based builds and automation where practical.
+- **Main areas:** Web development, Android development, UI/UX, Firebase, APIs, and deployment.
+- **Creative areas:** Website recreation, interface design, visual assets, and game experiments.
+- **Infrastructure interests:** Hosting platforms, VPS environments, domains, DNS, SEO, and automation.
 - **Portfolio:** [kafi.dev.bd](https://kafi.dev.bd)
 
-## Engineering Focus
+---
 
-| Area | What I work with |
-|:--|:--|
-| **Web development** | Responsive interfaces, semantic HTML, modern CSS, JavaScript functionality, and PHP-based projects. |
-| **Native Android** | Kotlin and Java application development, Android UI, app structure, and media-focused features. |
-| **Backend & integration** | Firebase Authentication, Cloud Firestore, Realtime Database, REST API integration, and JSON data handling. |
-| **Media applications** | IPTV workflows, M3U playlists, HLS streams, Android Media3, and playback integration concepts. |
-| **Automation & delivery** | GitHub Actions, automated build workflows, repository management, and deployment processes. |
-| **Web infrastructure** | Domains, DNS configuration, hosting, SSL, SEO fundamentals, and website deployment. |
+## 02 / What I Do
 
-## Technology Stack
+<details open>
+<summary><strong>Web Development & Website Recreation</strong></summary>
+<br/>
 
-<div align="center">
+- Build responsive websites and interactive web experiences.
+- Recreate existing website layouts and interfaces, adapting them into functional implementations.
+- Work with semantic HTML, CSS layouts, JavaScript interactions, and PHP-based projects.
+- Focus on responsive behaviour, usability, page structure, and performance.
+</details>
 
-**Languages**
+<details open>
+<summary><strong>Native Android Development</strong></summary>
+<br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,java,kotlin" alt="HTML, CSS, JavaScript, PHP, Java and Kotlin" />
+- Develop Android applications using Kotlin and Java.
+- Explore native UI, app architecture, device compatibility, and media playback.
+- Work with Android-focused utilities and streaming/media application concepts.
+- Use automated cloud builds when a local Android development environment is not practical.
+</details>
 
-**Platforms, Frameworks & Tools**
+<details>
+<summary><strong>UI/UX & Visual Design</strong></summary>
+<br/>
 
-<img src="https://skillicons.dev/icons?i=firebase,android,git,github,githubactions,vercel" alt="Firebase, Android, Git, GitHub, GitHub Actions and Vercel" />
+- Design clean interfaces, layouts, app screens, and web sections.
+- Explore typography, spacing, colour systems, visual hierarchy, and responsive composition.
+- Create and refine logos, banners, icons, and other digital visual assets.
+- Aim for interfaces that look polished while remaining clear and usable.
+</details>
 
-</div>
+<details>
+<summary><strong>Game Development & Interactive Experiments</strong></summary>
+<br/>
 
-### Technologies in Practice
+- Explore small game concepts and interactive experiences.
+- Experiment with gameplay ideas, interface elements, visual presentation, and interaction logic.
+- Interested in the intersection of programming, design, and playful user experiences.
+</details>
 
-- **Frontend:** HTML5, CSS3, JavaScript, responsive layouts, and browser APIs.
-- **Android:** Kotlin, Java, Android SDK concepts, and Android Media3.
-- **Backend services:** Firebase Authentication, Firestore, Realtime Database, and external APIs.
-- **Data & integration:** JSON, HTTP requests, REST conventions, and playlist formats such as M3U.
-- **Developer workflow:** Git, GitHub, GitHub Actions, code review, and release automation.
-- **Deployment & discovery:** GitHub Pages, Vercel, DNS, SSL, and search-engine optimization.
+<details>
+<summary><strong>Backend, APIs & Media Technology</strong></summary>
+<br/>
 
-*This stack reflects technologies I use or actively explore; it is not a claim of equal expertise in every tool.*
+- Integrate Firebase Authentication, Cloud Firestore, and Realtime Database.
+- Work with REST APIs, HTTP requests, JSON data, and external service integrations.
+- Explore IPTV workflows, M3U playlists, HLS streams, and Android Media3.
+</details>
 
-## Selected Projects
+<details>
+<summary><strong>Deployment, SEO & Web Infrastructure</strong></summary>
+<br/>
 
-A selection of projects that represent my interests in product development, Android, web platforms, and practical software.
-
-### 1. Kafi Developer Portfolio
-**Personal portfolio · Web**
-
-My developer portfolio and central project showcase. It presents my profile, technical interests, selected work, and ways to connect.
-
-- Website: [kafi.dev.bd](https://kafi.dev.bd)
-
-### 2. Kafi TV
-**Native Android · Media application**
-
-An Android-focused television and media application project. My work in this area explores media app structure, playback experiences, playlist-based content, and compatibility across Android devices.
-
-- Repository: [Kafi-1/kafi_tv-repo](https://github.com/Kafi-1/kafi_tv-repo)
-
-### 3. Hafezy Quran
-**Android · Islamic application**
-
-A Quran reading project focused on an accessible Mushaf-style experience, with offline-first usage as an important product goal.
-
-- Website: [hafezyquran.org.bd](https://hafezyquran.org.bd)
-- Repository: [Kafi-1/hafezy-quran](https://github.com/Kafi-1/hafezy-quran)
-
-### 4. Chip Mine
-**Web platform · Product development**
-
-A web platform project involving product presentation, web application workflows, and platform development.
-
-- Website: [chipmine.new.tg](https://chipmine.new.tg)
-- Repository: [Chipmine/Chip-mine](https://github.com/Chipmine/Chip-mine)
-
-### 5. BirthdayBox
-**Web application · Shareable digital cards**
-
-A lightweight web project for creating and sharing personalized birthday and greeting-card experiences through shareable links.
-
-- Website: [birthdaybox.xyz.ci](https://birthdaybox.xyz.ci)
-- Repository: [Kafi-1/Birthday-card](https://github.com/Kafi-1/Birthday-card)
-
-### 6. Chilmari E-Shop
-**E-commerce · Web**
-
-An e-commerce project exploring online storefront workflows, product discovery, and a shopping experience designed around a broad product catalogue.
-
-- Website: [chilmarieshop.top](https://chilmarieshop.top)
-
-### 7. GrabTube
-**Media utility · Android/software project**
-
-A media utility project focused on exploring media-related workflows and application functionality.
-
-- Repository: [Kafi-1/GrabTube](https://github.com/Kafi-1/GrabTube)
+- Deploy and manage projects across static hosting, application hosting, and cloud platforms.
+- Work with domains, DNS, SSL, hosting configuration, and deployment troubleshooting.
+- Apply technical and on-page SEO fundamentals, metadata, indexing, and structured content.
+- Explore VPS-based environments and server deployment workflows.
+</details>
 
 ---
 
-## How I Approach Development
-
-1. **Understand the problem** — identify the user need, constraints, and expected behaviour before implementation.
-2. **Plan the structure** — choose an appropriate architecture and keep the solution as simple as the requirements allow.
-3. **Build the core functionality** — prioritize working features, predictable behaviour, and a usable interface.
-4. **Test and review** — check edge cases, integration points, performance, and errors.
-5. **Ship and improve** — use version control and automation where possible, then iterate based on what needs improvement.
-
-## Engineering Principles
-
-- **Functionality first:** every interface element should have a purpose and work as expected.
-- **Maintainable code:** prefer clear naming, consistent structure, and understandable implementation.
-- **Resource awareness:** consider performance, device limitations, network conditions, and practical deployment costs.
-- **Honest documentation:** describe what a project does without inflated claims or invented metrics.
-- **Continuous learning:** learn through building, debugging, reviewing, and refining real projects.
-
-## Current Learning Goals
-
-- Deepening Kotlin and native Android development.
-- Improving application architecture and maintainable code organization.
-- Building more reliable API and Firebase integrations.
-- Strengthening debugging, testing, performance, and security practices.
-- Refining modern web UI/UX and accessibility.
-- Improving CI/CD and automated application build workflows.
-
-## Collaboration
-
-I'm interested in collaborating on practical software projects, learning from other developers, and contributing to products that solve real problems.
-
-If you have an idea, a useful project, or an opportunity to build something together, feel free to reach out.
+## 03 / Technology & Tools
 
 <div align="center">
 
-<a href="https://kafi.dev.bd"><img src="https://img.shields.io/badge/Website-kafi.dev.bd-0B2E24?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="mailto:me@kafi.dev.bd"><img src="https://img.shields.io/badge/Email-me%40kafi.dev.bd-D6B66D?style=for-the-badge&logo=gmail&logoColor=17211D" alt="Email" /></a>
-<a href="https://t.me/abdullahallkafi1"><img src="https://img.shields.io/badge/Telegram-@abdullahallkafi1-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="https://github.com/Kafi-1"><img src="https://img.shields.io/badge/GitHub-Kafi--1-17211D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+### Languages & Core Web
+
+<img src="https://skillicons.dev/icons?i=html,css,js,php,java,kotlin" alt="HTML CSS JavaScript PHP Java Kotlin" />
+
+### Backend, Data & APIs
+
+<img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" />
+<img src="https://img.shields.io/badge/REST%20API-Integration-435B4A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/JSON-Data%20Handling-435B4A?style=for-the-badge" />
+
+### Hosting, Cloud & Deployment
+
+<img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,linux,docker,githubactions" alt="Vercel Netlify Cloudflare Linux Docker GitHub Actions" />
+
+<img src="https://img.shields.io/badge/Render-Application%20Hosting-435B4A?style=for-the-badge&logo=render&logoColor=white" />
+<img src="https://img.shields.io/badge/Koyeb-Cloud%20Deployment-435B4A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Hugging%20Face-AI%20Platform-435B4A?style=for-the-badge&logo=huggingface&logoColor=white" />
+<img src="https://img.shields.io/badge/VPS-Server%20Environments-435B4A?style=for-the-badge&logo=linux&logoColor=white" />
+
+### Design & Creative Tools
+
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,blender" alt="Figma Photoshop Illustrator Blender" />
+
+### Version Control & Workflow
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git GitHub VS Code" />
+
+</div>
+
+> **My toolkit is project-driven.** I choose tools based on the product requirements, hosting constraints, performance needs, and the workflow—not simply because a technology is popular.
+
+---
+
+## 04 / Selected Work
+
+| PROJECT | CATEGORY | DETAILS |
+|:--|:--|:--|
+| **Kafi Portfolio** | Personal Website | Developer identity, portfolio, and project showcase. |
+| **Kafi TV** | Android / Media | Native Android media and television application. |
+| **Hafezy Quran** | Android / Islamic | Offline-focused Quran reading experience. |
+| **Chip Mine** | Web Platform | Product and platform development. |
+| **BirthdayBox** | Web / Creative | Shareable digital greeting-card experience. |
+| **Chilmari E-Shop** | E-commerce | Online storefront and product catalogue project. |
+| **GrabTube** | Media Utility | Media-related utility application project. |
+
+### Explore the projects
+
+- [Kafi Portfolio](https://kafi.dev.bd)
+- [Kafi TV — Repository](https://github.com/Kafi-1/kafi_tv-repo)
+- [Hafezy Quran — Website](https://hafezyquran.org.bd) · [Repository](https://github.com/Kafi-1/hafezy-quran)
+- [Chip Mine — Website](https://chipmine.new.tg) · [Repository](https://github.com/Chipmine/Chip-mine)
+- [BirthdayBox — Website](https://birthdaybox.xyz.ci) · [Repository](https://github.com/Kafi-1/Birthday-card)
+- [Chilmari E-Shop — Website](https://chilmarieshop.top)
+- [GrabTube — Repository](https://github.com/Kafi-1/GrabTube)
+
+---
+
+## 05 / Beyond Coding
+
+I also enjoy the creative side of technology:
+
+- **Interface design:** Turning rough ideas into structured, polished screens.
+- **Website recreation:** Studying existing interfaces and rebuilding their layout and behaviour.
+- **Branding & graphics:** Exploring logo concepts, banners, icons, and visual identity.
+- **Game experiments:** Exploring small game ideas, interaction patterns, and playful UI.
+- **SEO & discoverability:** Improving website structure and helping content become easier to find.
+
+---
+
+## 06 / Development Workflow
+
+<div align="center">
+
+**IDEA** → **PLAN** → **DESIGN** → **DEVELOP** → **TEST** → **DEPLOY** → **IMPROVE**
+
+</div>
+
+I prefer a practical workflow: understand the requirements, map the experience, build the core functionality, test on real devices and browsers, deploy carefully, and improve based on what actually needs attention.
+
+## 07 / Currently Exploring
+
+- Better Kotlin patterns and native Android architecture.
+- More maintainable JavaScript and backend integrations.
+- UI/UX systems, visual consistency, and responsive design.
+- Cloud deployment, VPS administration, and automation.
+- Technical SEO, web performance, and application security.
+- Game mechanics and interactive product experiences.
+
+---
+
+## 08 / Let's Connect
+
+Have a project idea, collaboration opportunity, or something interesting to build? Feel free to reach out.
+
+<div align="center">
+
+<a href="https://kafi.dev.bd"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0B2E24?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="mailto:me@kafi.dev.bd"><img src="https://img.shields.io/badge/Email-me%40kafi.dev.bd-D6B66D?style=for-the-badge&logo=gmail&logoColor=17211D" /></a>
+<a href="https://t.me/abdullahallkafi1"><img src="https://img.shields.io/badge/Telegram-Message%20Me-229ED9?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<a href="https://github.com/Kafi-1"><img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-17211D?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <br/><br/>
 
-*Thanks for visiting my profile. Let's build something useful.*
+*Curiosity keeps me learning. Building keeps me growing.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0B2E24&height=105&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B2E24&height=115&section=footer" width="100%" alt="" />
 
 </div>

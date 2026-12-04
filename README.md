@@ -37,7 +37,30 @@ I enjoy recreating website layouts and user experiences, building practical tool
 
 ---
 
-## 02 / What I Do
+## 02 / Developer Terminal
+
+<div align="center">
+
+```bash
+┌──(kafi㉿developer)-[~]
+└─$ whoami
+Md Abdullah Al Kafi
+
+└─$ interests
+Web Development · Native Android · UI/UX · APIs
+
+└─$ toolkit
+Kotlin · Java · JavaScript · PHP · Firebase
+
+└─$ philosophy
+Learn continuously. Build practically. Improve consistently.
+```
+
+</div>
+
+---
+
+## 03 / What I Do
 
 <details open>
 <summary><strong>Web Development & Website Recreation</strong></summary>
@@ -136,7 +159,34 @@ I enjoy recreating website layouts and user experiences, building practical tool
 
 ---
 
-## 04 / Game & Interactive Lab
+## 05 / Development Ecosystem
+
+A practical overview of the platforms and tools I use or explore across the software delivery lifecycle.
+
+| AREA | TOOLS & PLATFORMS |
+|:--|:--|
+| **Code & Collaboration** | Git · GitHub · GitHub Actions |
+| **Frontend & Web** | HTML · CSS · JavaScript · PHP |
+| **Android** | Kotlin · Java · Android / Media3 |
+| **Backend & Data** | Firebase · REST APIs · JSON |
+| **Static & Frontend Hosting** | GitHub Pages · Netlify · Vercel |
+| **App & Cloud Hosting** | Render · Koyeb · Hugging Face Spaces |
+| **Infrastructure** | Linux · VPS · Docker · DNS · SSL |
+| **Design & Creative** | Figma · Photoshop · Illustrator · Blender |
+| **Discoverability** | Technical SEO · Metadata · Structured Data |
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/BUILD-GitHub%20%7C%20Actions-0B2E24?style=flat-square&logo=github&logoColor=F5F0E6" />
+<img src="https://img.shields.io/badge/DEPLOY-Netlify%20%7C%20Vercel-D6B66D?style=flat-square" />
+<img src="https://img.shields.io/badge/HOST-Render%20%7C%20Koyeb%20%7C%20VPS-435B4A?style=flat-square" />
+<img src="https://img.shields.io/badge/DESIGN-Figma%20%7C%20Creative%20Tools-0B2E24?style=flat-square" />
+
+</div>
+
+---
+
+## 06 / Game & Interactive Lab
 
 <div align="center">
 
@@ -158,31 +208,29 @@ I enjoy exploring the creative side of programming through **mini-games, game co
 
 ---
 
-## 05 / Selected Work
+## 07 / Featured Projects
 
-| PROJECT | CATEGORY | DETAILS |
+A selection of projects across web, Android, media, productivity, and creative development.
+
+| PROJECT | WHAT IT IS | EXPLORE |
 |:--|:--|:--|
-| **Kafi Portfolio** | Personal Website | Developer identity, portfolio, and project showcase. |
-| **Kafi TV** | Android / Media | Native Android media and television application. |
-| **Hafezy Quran** | Android / Islamic | Offline-focused Quran reading experience. |
-| **Chip Mine** | Web Platform | Product and platform development. |
-| **BirthdayBox** | Web / Creative | Shareable digital greeting-card experience. |
-| **Chilmari E-Shop** | E-commerce | Online storefront and product catalogue project. |
-| **GrabTube** | Media Utility | Media-related utility application project. |
+| **Kafi Portfolio** | Personal developer website and project showcase. | [Live Website](https://kafi.dev.bd) |
+| **Kafi TV** | Native Android media and television application. | [Source Code](https://github.com/Kafi-1/kafi_tv-repo) |
+| **Hafezy Quran** | Quran reading experience with an offline-focused approach. | [Website](https://hafezyquran.org.bd) · [Source](https://github.com/Kafi-1/hafezy-quran) |
+| **Chip Mine** | Web platform and product development. | [Website](https://chipmine.new.tg) · [Source](https://github.com/Chipmine/Chip-mine) |
+| **BirthdayBox** | Shareable digital greeting-card experience. | [Website](https://birthdaybox.xyz.ci) · [Source](https://github.com/Kafi-1/Birthday-card) |
+| **Chilmari E-Shop** | E-commerce storefront and product catalogue project. | [Website](https://chilmarieshop.top) |
+| **GrabTube** | Media utility application project. | [Source Code](https://github.com/Kafi-1/GrabTube) |
 
-### Explore the projects
+<div align="center">
 
-- [Kafi Portfolio](https://kafi.dev.bd)
-- [Kafi TV — Repository](https://github.com/Kafi-1/kafi_tv-repo)
-- [Hafezy Quran — Website](https://hafezyquran.org.bd) · [Repository](https://github.com/Kafi-1/hafezy-quran)
-- [Chip Mine — Website](https://chipmine.new.tg) · [Repository](https://github.com/Chipmine/Chip-mine)
-- [BirthdayBox — Website](https://birthdaybox.xyz.ci) · [Repository](https://github.com/Kafi-1/Birthday-card)
-- [Chilmari E-Shop — Website](https://chilmarieshop.top)
-- [GrabTube — Repository](https://github.com/Kafi-1/GrabTube)
+<a href="https://github.com/Kafi-1?tab=repositories"><img src="https://img.shields.io/badge/VIEW-ALL%20REPOSITORIES-0B2E24?style=for-the-badge&logo=github&logoColor=F5F0E6" alt="View all repositories" /></a>
+
+</div>
 
 ---
 
-## 06 / Beyond Coding
+## 08 / Beyond Coding
 
 I also enjoy the creative side of technology:
 
@@ -194,7 +242,7 @@ I also enjoy the creative side of technology:
 
 ---
 
-## 07 / Development Workflow
+## 09 / Development Workflow
 
 <div align="center">
 
@@ -204,18 +252,38 @@ I also enjoy the creative side of technology:
 
 I prefer a practical workflow: understand the requirements, map the experience, build the core functionality, test on real devices and browsers, deploy carefully, and improve based on what actually needs attention.
 
-## 08 / Currently Exploring
+## 10 / Current Focus & Roadmap
 
-- Better Kotlin patterns and native Android architecture.
-- More maintainable JavaScript and backend integrations.
-- UI/UX systems, visual consistency, and responsive design.
-- Cloud deployment, VPS administration, and automation.
-- Technical SEO, web performance, and application security.
-- Game mechanics and interactive product experiences.
+These are the areas I am actively exploring and the direction I want to keep developing—without treating a roadmap as a list of completed work.
+
+| STAGE | FOCUS AREAS |
+|:--|:--|
+| **Current Focus** | Kotlin and native Android architecture · Responsive web interfaces · Firebase and API integration |
+| **Next Up** | Cleaner application architecture · Better testing and debugging workflows · Performance and accessibility |
+| **Exploring** | Cloud deployment and VPS operations · Automation · Game mechanics and interactive experiences |
+| **Long-Term Direction** | Build reliable, useful products that connect thoughtful design with practical engineering |
+
+**Working principles:** build the core functionality first, keep interfaces clear, test on real devices, document important decisions, and improve iteratively.
 
 ---
 
-## 09 / GitHub Activity
+## 11 / GitHub Activity
+
+### GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Kafi-1&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" width="100%" />
+
+</div>
+
+### Coding Activity Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kafi-1&bg_color=F5F0E6&color=0B2E24&line=435B4A&point=D6B66D&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" width="100%" />
+
+</div>
 
 ### Contribution Streak
 
@@ -237,11 +305,11 @@ I prefer a practical workflow: understand the requirements, map the experience, 
 
 </div>
 
-> This animated contribution graph is generated by GitHub Actions and published to the `output` branch. The workflow runs automatically after its workflow file is updated and then on its daily schedule.
+> Activity cards are provided by external services and may occasionally take time to update. The contribution snake is generated by GitHub Actions and published to the `output` branch on its daily schedule.
 
 ---
 
-## 10 / Let's Connect
+## 12 / Let's Connect
 
 Have a project idea, collaboration opportunity, or something interesting to build? Feel free to reach out.
 

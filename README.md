@@ -230,21 +230,15 @@ I enjoy exploring the creative side of programming through **mini-games, game co
 
 A selection of projects across web, Android, media, productivity, and creative development.
 
-| PROJECT | WHAT IT IS | EXPLORE |
+| PROJECT | WHAT IT IS | WEBSITE |
 |:--|:--|:--|
-| **Kafi Portfolio** | Personal developer website and project showcase. | [Live Website](https://kafi.dev.bd) |
-| **Kafi TV** | Native Android media and television application. | [Source Code](https://github.com/Kafi-1/kafi_tv-repo) |
-| **Hafezy Quran** | Quran reading experience with an offline-focused approach. | [Website](https://hafezyquran.org.bd) · [Source](https://github.com/Kafi-1/hafezy-quran) |
-| **Chip Mine** | Web platform and product development. | [Website](https://chipmine.new.tg) · [Source](https://github.com/Chipmine/Chip-mine) |
-| **BirthdayBox** | Shareable digital greeting-card experience. | [Website](https://birthdaybox.xyz.ci) · [Source](https://github.com/Kafi-1/Birthday-card) |
-| **Chilmari E-Shop** | E-commerce storefront and product catalogue project. | [Website](https://chilmarieshop.top) |
-| **GrabTube** | Media utility application project. | [Source Code](https://github.com/Kafi-1/GrabTube) |
-
-<div align="center">
-
-<a href="https://github.com/Kafi-1?tab=repositories"><img src="https://img.shields.io/badge/VIEW-ALL%20REPOSITORIES-0B2E24?style=for-the-badge&logo=github&logoColor=F5F0E6" alt="View all repositories" /></a>
-
-</div>
+| **Kafi Portfolio** | Personal developer website and project showcase. | [kafi.dev.bd](https://kafi.dev.bd) |
+| **Kafi TV** | Native Android media and television application. | [kafi.store.cv](https://kafi.store.cv) |
+| **Hafezy Quran** | Quran reading experience with an offline-focused approach. | [hafezyquran.xyz](https://hafezyquran.xyz) |
+| **Chip Mine** | Web platform and product development. | [chipmine.new.tg](https://chipmine.new.tg) |
+| **BirthdayBox** | Shareable digital greeting-card experience. | [brithdaybox.xyz.ci](https://brithdaybox.xyz.ci) |
+| **Chilmari E-Shop** | E-commerce storefront and product catalogue project. | [chilmarieshop.top](https://chilmarieshop.top) |
+| **GrabTube** | Media utility application project. | — |
 
 ---
 
@@ -254,14 +248,13 @@ A visual shortcut to selected projects. These are now **static SVG assets stored
 
 <div align="center">
 
-<a href="https://github.com/Kafi-1/kafi_tv-repo"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/kafi-tv.svg" width="49%" alt="Kafi TV — Native Android media app" /></a>
-<a href="https://github.com/Kafi-1/hafezy-quran"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/hafezy-quran.svg" width="49%" alt="Hafezy Quran — Offline-first Quran app" /></a>
-<a href="https://github.com/Chipmine/Chip-mine"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/chip-mine.svg" width="49%" alt="Chip Mine — Web platform" /></a>
-<a href="https://github.com/Kafi-1/Birthday-card"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/birthdaybox.svg" width="49%" alt="BirthdayBox — Digital greeting experience" /></a>
+<a href="https://kafi.store.cv"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/kafi-tv.svg" width="49%" alt="Kafi TV — Native Android media app" /></a>
+<a href="https://hafezyquran.xyz"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/hafezy-quran.svg" width="49%" alt="Hafezy Quran — Offline-first Quran app" /></a>
+<a href="https://chipmine.new.tg"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/chip-mine.svg" width="49%" alt="Chip Mine — Web platform" /></a>
+<a href="https://brithdaybox.xyz.ci"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/birthdaybox.svg" width="49%" alt="BirthdayBox — Digital greeting experience" /></a>
 
 </div>
 
-[Browse all repositories](https://github.com/Kafi-1?tab=repositories)
 
 ---
 

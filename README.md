@@ -60,6 +60,19 @@ Learn continuously. Build practically. Improve consistently.
 
 ---
 
+## 02.5 / Live Developer Dashboard
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Kafi-1&show_icons=true&hide_border=true&bg_color=F5F0E6&title_color=0B2E24&text_color=435B4A&icon_color=D6B66D&rank_icon=github" height="165" alt="GitHub account statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kafi-1&layout=compact&hide_border=true&bg_color=F5F0E6&title_color=0B2E24&text_color=435B4A" height="165" alt="Most used programming languages" />
+
+</div>
+
+> These cards are generated from public GitHub data. Language percentages reflect detected repository code, not total time spent coding.
+
+---
+
 ## 03 / What I Do
 
 <details open>
@@ -230,6 +243,21 @@ A selection of projects across web, Android, media, productivity, and creative d
 
 ---
 
+## 07.5 / Project Showcase
+
+A visual shortcut to selected source repositories. Open a card to explore its code, documentation, and activity.
+
+<div align="center">
+
+<a href="https://github.com/Kafi-1/kafi_tv-repo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kafi-1&repo=kafi_tv-repo&hide_border=true&bg_color=F5F0E6&title_color=0B2E24&text_color=435B4A&icon_color=D6B66D" width="49%" alt="Kafi TV repository card" /></a>
+<a href="https://github.com/Kafi-1/hafezy-quran"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kafi-1&repo=hafezy-quran&hide_border=true&bg_color=F5F0E6&title_color=0B2E24&text_color=435B4A&icon_color=D6B66D" width="49%" alt="Hafezy Quran repository card" /></a>
+<a href="https://github.com/Chipmine/Chip-mine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Chipmine&repo=Chip-mine&hide_border=true&bg_color=F5F0E6&title_color=0B2E24&text_color=435B4A&icon_color=D6B66D" width="49%" alt="Chip Mine repository card" /></a>
+<a href="https://github.com/Kafi-1/Birthday-card"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kafi-1&repo=Birthday-card&hide_border=true&bg_color=F5F0E6&title_color=0B2E24&text_color=435B4A&icon_color=D6B66D" width="49%" alt="BirthdayBox repository card" /></a>
+
+</div>
+
+---
+
 ## 08 / Beyond Coding
 
 I also enjoy the creative side of technology:
@@ -239,6 +267,26 @@ I also enjoy the creative side of technology:
 - **Branding & graphics:** Exploring logo concepts, banners, icons, and visual identity.
 - **Game experiments:** Exploring small game ideas, interaction patterns, and playful UI.
 - **SEO & discoverability:** Improving website structure and helping content become easier to find.
+
+---
+
+## 08.5 / Currently Building
+
+A compact focus board for the areas I am actively developing and improving. This is a manually maintained snapshot—not a live coding tracker.
+
+| FOCUS | CURRENT DIRECTION |
+|:--|:--|
+| **Android** | Kotlin app architecture, native UI, and media workflows |
+| **Web** | Responsive interfaces, usability, and practical website features |
+| **Backend** | Firebase integration, API workflows, and reliable data handling |
+| **Product Lab** | Improving existing projects and exploring useful new tools |
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-0B2E24?style=for-the-badge&logo=github&logoColor=F5F0E6" alt="Learning and building status" />
+<img src="https://img.shields.io/badge/NEXT-TEST%20%7C%20REFINE%20%7C%20SHIP-D6B66D?style=for-the-badge" alt="Next steps" />
+
+</div>
 
 ---
 
@@ -287,6 +335,16 @@ These are the areas I am actively exploring and the direction I want to keep dev
 
 </div>
 
+### Contribution Calendar
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/0B2E24/Kafi-1" alt="GitHub contribution calendar heatmap" width="100%" />
+
+</div>
+
+---
+
 ### Contribution Streak
 
 <div align="center">
@@ -334,6 +392,6 @@ Have a project idea, collaboration opportunity, or something interesting to buil
 
 [![Explore repositories](https://img.shields.io/badge/EXPLORE-My%20Repositories-0B2E24?style=for-the-badge&logo=github&logoColor=F5F0E6)](https://github.com/Kafi-1?tab=repositories)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0B2E24&height=115&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B2E24&height=150&section=footer&text=KaFi&fontSize=42&fontColor=F5F0E6&fontAlignY=68&desc=BUILD%20WITH%20PURPOSE&descSize=11&descColor=D6B66D&descAlignY=88" width="100%" alt="KaFi — Build with purpose" />
 
 </div>

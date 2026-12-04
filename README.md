@@ -122,7 +122,7 @@ Learn continuously. Build practically. Improve consistently.
 
 ---
 
-## 03 / Technology & Tools
+## 04 / Technology & Tools
 
 <div align="center">
 

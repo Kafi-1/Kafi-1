@@ -250,18 +250,19 @@ A selection of projects across web, Android, media, productivity, and creative d
 
 ## 07.5 / Project Showcase
 
-A visual shortcut to selected source repositories. Each preview is served by GitHub's own Open Graph image endpoint rather than a third-party stats-card generator.
+A visual shortcut to selected projects. These are now **static SVG assets stored inside this repository**, so the section no longer depends on GitHub's generated Open Graph preview service or third-party image-card APIs.
 
 <div align="center">
 
-<a href="https://github.com/Kafi-1/kafi_tv-repo"><img src="https://opengraph.githubassets.com/1/Kafi-1/kafi_tv-repo" width="49%" alt="Kafi TV repository preview" /></a>
-<a href="https://github.com/Kafi-1/hafezy-quran"><img src="https://opengraph.githubassets.com/1/Kafi-1/hafezy-quran" width="49%" alt="Hafezy Quran repository preview" /></a>
-<a href="https://github.com/Chipmine/Chip-mine"><img src="https://opengraph.githubassets.com/1/Chipmine/Chip-mine" width="49%" alt="Chip Mine repository preview" /></a>
-<a href="https://github.com/Kafi-1/Birthday-card"><img src="https://opengraph.githubassets.com/1/Kafi-1/Birthday-card" width="49%" alt="BirthdayBox repository preview" /></a>
+<a href="https://github.com/Kafi-1/kafi_tv-repo"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/kafi-tv.svg" width="49%" alt="Kafi TV — Native Android media app" /></a>
+<a href="https://github.com/Kafi-1/hafezy-quran"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/hafezy-quran.svg" width="49%" alt="Hafezy Quran — Offline-first Quran app" /></a>
+<a href="https://github.com/Chipmine/Chip-mine"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/chip-mine.svg" width="49%" alt="Chip Mine — Web platform" /></a>
+<a href="https://github.com/Kafi-1/Birthday-card"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/birthdaybox.svg" width="49%" alt="BirthdayBox — Digital greeting experience" /></a>
 
 </div>
 
 [Browse all repositories](https://github.com/Kafi-1?tab=repositories)
+
 ---
 
 ## 08 / Beyond Coding

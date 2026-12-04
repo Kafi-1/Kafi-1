@@ -1,235 +1,99 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Abdullah%20Al%20Kafi&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=38&desc=🚀%20Independent%20Developer%20%7C%20Bangladesh%20🇧🇩&descAlignY=58&descSize=22" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B2E24&height=190&section=header&text=Md%20Abdullah%20Al%20Kafi&fontSize=42&fontColor=F5F0E6&fontAlignY=42&desc=STUDENT%20%20%E2%80%A2%20%20DEVELOPER%20%20%E2%80%A2%20%20TECH%20ENTHUSIAST&descSize=13&descAlignY=68&descColor=D6B66D" width="100%" alt="Md Abdullah Al Kafi — GitHub profile header" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Full+Stack+Web+Developer+💻;Firebase+%26+JavaScript+Enthusiast+🔥;IPTV+%26+Streaming+Creator+📺;eSports+Platform+Builder+🎮;E-Commerce+Developer+🛒;Owner+%26+Admin+of+Chilmari+E-Shop+🏪;Building+from+Bangladesh+🇧🇩+on+Mobile+📱)](https://git.io/typing-svg)
+<a href="https://kafi.dev.bd"><img src="https://img.shields.io/badge/Portfolio-kafi.dev.bd-0B2E24?style=for-the-badge&logo=googlechrome&logoColor=F5F0E6" alt="Portfolio" /></a>
+<a href="mailto:me@kafi.dev.bd"><img src="https://img.shields.io/badge/Email-Contact-D6B66D?style=for-the-badge&logo=gmail&logoColor=0B2E24" alt="Email" /></a>
+<a href="https://github.com/Kafi-1"><img src="https://img.shields.io/badge/GitHub-Kafi--1-17211D?style=for-the-badge&logo=github&logoColor=F5F0E6" alt="GitHub" /></a>
 
-<br/>
+<br/><br/>
 
-[![Profile Views](https://visitcount.itsvg.in/api?id=kafi-1&icon=6&color=6)](https://visitcount.itsvg.in)
-&nbsp;
-[![GitHub followers](https://img.shields.io/github/followers/kafi-1?label=Followers&style=social)](https://github.com/kafi-1)
-
-</div>
-
----
-
-<table>
-<tr>
-<td valign="top" width="55%">
-
-## 🚀 About Me
-
-👨‍💻 **Abdullah Al Kafi**
-Independent Web Developer from **Chilmari, Kurigram, Bangladesh 🇧🇩**
-
-🏪 **Owner · Admin · Developer** of:
-- 🛒 [**Chilmari E-Shop**](https://chilmarieshop.top) — চিলমারী উপজেলার অনলাইন শপ
-- 🌐 [**Chilmari E-Shop Official Portal**](https://portal.chilmarieshop.top)
-
-🔭 **Currently Building:**
-- 🏆 Kafi Tournament — Firebase eSports Platform
-- 📺 TV BY KAFI — IPTV Streaming App
-- 🛒 Chilmari E-Shop — Full E-Commerce Store
-
-📱 **Mobile-First Developer** — I code everything from my phone, zero build tools!
-
-💡 **Philosophy:**
-> *"Never break existing code — only build on top of it"*
-
-🌱 Always learning · Always building · Always shipping
-
-</td>
-<td valign="top" width="45%">
-
-<br/>
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="coding"/>
-
-</td>
-</tr>
-</table>
-
----
-
-## 🏪 Featured Project — Chilmari E-Shop
-
-<div align="center">
-
-> 🇧🇩 **চিলমারী উপজেলার প্রথম ও বিশ্বস্ত অনলাইন শপ** — কুড়িগ্রাম, বাংলাদেশ
-
-| | Details |
-|:--|:--|
-| 🌐 **Shop** | [chilmarieshop.top](https://chilmarieshop.top) |
-| 🏛️ **Official Portal** | [portal.chilmarieshop.top](https://portal.chilmarieshop.top) |
-| 📍 **Location** | Chilmari, Kurigram, Bangladesh |
-| 🛍️ **Category** | Local & Digital Products, Game Top-up |
-| 💳 **Payment** | bKash · Nagad · Cash on Delivery |
-| 👤 **Role** | Owner · Admin · Developer |
+*Building useful digital products — from web experiences to native Android apps.*
 
 </div>
 
 ---
 
-## 🌐 All Projects
+## About
+
+Hi, I'm **Md Abdullah Al Kafi** — a student, developer, and technology enthusiast from Bangladesh.
+
+I enjoy turning ideas into practical software. My work spans **web development, native Android applications, Firebase-powered systems, APIs, automation, and streaming/media applications**. I care about useful features, clear interfaces, maintainable code, and solutions that can run reliably with limited resources.
+
+I'm continuously learning, experimenting, and shipping projects. I also use mobile-first development workflows and GitHub Actions to build and maintain software.
+
+> **My approach:** Understand the problem first. Build the simplest reliable solution. Keep improving it.
+
+## What I Work On
+
+- **Web development:** Responsive websites and web applications using HTML, CSS, and JavaScript.
+- **Android development:** Native Android apps with Kotlin and Java, including media-focused applications.
+- **Backend & data:** Firebase Authentication, Cloud Firestore, Realtime Database, and API integrations.
+- **Media technology:** IPTV concepts, playlist handling, HLS playback, and media app architecture.
+- **Automation & delivery:** GitHub Actions, build workflows, deployment, and practical developer tooling.
+- **Web infrastructure:** Domains, DNS, hosting, SEO, and application integration.
+
+## Technology
 
 <div align="center">
 
-| 🚀 Project | 📝 Description | 🛠️ Tech |
-|:----------|:--------------|:--------|
-| 🏆 **Kafi Tournament** | Firebase eSports Tournament Platform with wallet, roles & real-time sync | HTML · JS · Firebase |
-| 📺 **TV BY KAFI** | IPTV Streaming Web App & Android APK with HLS playback | HTML · ExoPlayer · Firebase |
-| 🛒 **Chilmari E-Shop** | Local & Digital E-Commerce for Chilmari, Kurigram | HTML · CSS · JS · Firebase |
-| 🤖 **KAFI AI** | Multi-provider AI Chatbot (Gemini · OpenAI · Anthropic) | HTML · JS · Firestore |
-| 📱 **DEV KAFI** | Personal Portfolio with Firebase Admin Panel | HTML · CSS · Firebase |
-| 📡 **TV BY KAFI Android** | Native IPTV Android App built via GitHub Actions | Java · Kotlin · ExoPlayer |
+**Languages & Web**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,php,java,kotlin" alt="HTML, CSS, JavaScript, PHP, Java and Kotlin" />
+
+**Platforms & Tools**
+
+<img src="https://skillicons.dev/icons?i=firebase,git,github,githubactions,android,vercel" alt="Firebase, Git, GitHub, GitHub Actions, Android and Vercel" />
 
 </div>
 
----
+Also exploring and working with REST APIs, Firebase services, Android Media3, SEO, web infrastructure, and automation.
 
-## 🛠️ Tech Stack
+## Selected Projects
 
-<div align="center">
+| Project | What it is | Links |
+|:--|:--|:--|
+| **Kafi Developer Portfolio** | My personal developer profile and project showcase. | [Website](https://kafi.dev.bd) |
+| **Kafi TV** | Android-focused TV and media streaming application. | [Project repository](https://github.com/Kafi-1/kafi_tv-repo) |
+| **Hafezy Quran** | An offline-friendly Quran reading experience with a Mushaf-focused interface. | [Website](https://hafezyquran.org.bd) · [Source](https://github.com/Kafi-1/hafezy-quran) |
+| **Chip Mine** | A web product and platform project. | [Website](https://chipmine.new.tg) · [Source](https://github.com/Chipmine/Chip-mine) |
+| **BirthdayBox** | Shareable digital birthday and greeting cards. | [Website](https://birthdaybox.xyz.ci) · [Source](https://github.com/Kafi-1/Birthday-card) |
+| **Chilmari E-Shop** | An e-commerce project built around local shopping and online storefront workflows. | [Website](https://chilmarieshop.top) |
+| **GrabTube** | A media utility project. | [Source](https://github.com/Kafi-1/GrabTube) |
 
-### 💻 Languages & Core
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Markdown](https://img.shields.io/badge/Markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
+*Project details and availability may evolve as development continues.*
 
-### 🔥 Backend & Database
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Firestore](https://img.shields.io/badge/Firestore-FF6F00?style=for-the-badge&logo=firebase&logoColor=white)
-![Firebase Realtime DB](https://img.shields.io/badge/Realtime%20DB-FF6F00?style=for-the-badge&logo=firebase&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+## Currently Learning & Exploring
 
-### 🚀 Deployment & DevOps
-![Netlify](https://img.shields.io/badge/Netlify-%2300C7B7.svg?style=for-the-badge&logo=netlify&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-121013?style=for-the-badge&logo=github&logoColor=white)
+- Improving Kotlin and modern native Android development.
+- Building reliable app architectures and practical API integrations.
+- Better application performance, security, and maintainability.
+- Clean UI/UX and accessible, responsive web interfaces.
+- Automation that makes development and release workflows simpler.
 
-### 📱 Mobile & Streaming
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
-![HLS](https://img.shields.io/badge/HLS%20Streaming-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
+## Principles
 
-### 🔌 APIs & Integrations
-![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic%20Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white)
-![ImgBB](https://img.shields.io/badge/ImgBB-2196F3?style=for-the-badge&logo=image&logoColor=white)
+- **Function over decoration** — interfaces should be attractive and genuinely usable.
+- **Keep it maintainable** — readable code and clear structure matter.
+- **Build for real constraints** — performance and resource efficiency are part of good engineering.
+- **Learn by shipping** — practical projects are a core part of how I grow.
+- **Be honest about progress** — no inflated metrics or claims; let the work speak.
 
-</div>
-
----
-
-## 📊 GitHub Stats
+## Connect
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kafi-1&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" height="175"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kafi-1&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" height="175"/>
+<a href="https://kafi.dev.bd"><img src="https://img.shields.io/badge/Website-kafi.dev.bd-0B2E24?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="mailto:me@kafi.dev.bd"><img src="https://img.shields.io/badge/Email-me%40kafi.dev.bd-D6B66D?style=for-the-badge&logo=gmail&logoColor=17211D" alt="Email" /></a>
+<a href="https://t.me/abdullahallkafi1"><img src="https://img.shields.io/badge/Telegram-@abdullahallkafi1-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://github.com/Kafi-1"><img src="https://img.shields.io/badge/GitHub-Kafi--1-17211D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-</div>
+<br/><br/>
 
-<div align="center">
+*Open to meaningful collaboration, learning, and building useful products together.*
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=kafi-1&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-
-[![Kafi's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kafi-1&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=kafi-1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7)
-
-</div>
-
----
-
-## 💡 Skills Overview
-
-<div align="center">
-
-| Skill | Level |
-|:------|:------|
-| HTML5 & CSS3 | ██████████ 95% |
-| Vanilla JavaScript | █████████░ 90% |
-| Firebase / Firestore | ████████░░ 80% |
-| PWA & Mobile Dev | ███████░░░ 75% |
-| UI/UX Design | ███████░░░ 70% |
-| Android (Java/Kotlin) | █████░░░░░ 55% |
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-
-</div>
-
----
-
-## 📬 Connect With Me
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/📧%20Email-kafiabdullahall60%40yahoo.com-D14836?style=for-the-badge&logo=yahoo&logoColor=white)](mailto:kafiabdullahall60@yahoo.com)
-
-[![Facebook](https://img.shields.io/badge/Facebook-Abdullah%20Al%20Kafi-%231877F2?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/abdullahall.kafi.710)
-
-[![Telegram](https://img.shields.io/badge/Telegram-%40abdullahallkafi1-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/abdullahallkafi1)
-
-[![GitHub](https://img.shields.io/badge/GitHub-kafi--1-%23121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kafi-1)
-
-[![Chilmari E-Shop](https://img.shields.io/badge/🛒%20Chilmari%20E--Shop-chilmarieshop.top-FF6B35?style=for-the-badge)](https://chilmarieshop.top)
-
-[![Official Portal](https://img.shields.io/badge/🌐%20Official%20Portal-portal.chilmarieshop.top-6C63FF?style=for-the-badge)](https://portal.chilmarieshop.top)
-
-</div>
-
----
-
-<div align="center">
-
-### ✍️ Dev Quote of the Day
-![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</div>
-
----
-
-<div align="center">
-
-**💬 "চিলমারীর গর্বিত ডেভেলপার — মোবাইল দিয়ে স্বপ্ন বাস্তবে রূপ দিচ্ছি 🚀"**
-
-<br/>
-
-*Open to collaboration on Web Apps, IPTV, eSports & E-Commerce projects*
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer&text=Let's%20Build%20Together!&fontSize=28&fontColor=fff&animation=twinkling&fontAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B2E24&height=100&section=footer" width="100%" alt="" />
 
 </div>

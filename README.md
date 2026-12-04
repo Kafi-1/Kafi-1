@@ -236,7 +236,7 @@ A selection of projects across web, Android, media, productivity, and creative d
 | **Kafi TV** | Native Android media and television application. | [kafi.store.cv](https://kafi.store.cv) |
 | **Hafezy Quran** | Quran reading experience with an offline-focused approach. | [hafezyquran.xyz](https://hafezyquran.xyz) |
 | **Chip Mine** | Web platform and product development. | [chipmine.new.tg](https://chipmine.new.tg) |
-| **BirthdayBox** | Shareable digital greeting-card experience. | [brithdaybox.xyz.ci](https://brithdaybox.xyz.ci) |
+| **BirthdayBox** | Shareable digital greeting-card experience. | [birthdaybox.xyz.ci](https://birthdaybox.xyz.ci) |
 | **Chilmari E-Shop** | E-commerce storefront and product catalogue project. | [chilmarieshop.top](https://chilmarieshop.top) |
 | **GrabTube** | Media utility application project. | — |
 
@@ -251,7 +251,7 @@ A visual shortcut to selected projects. These are now **static SVG assets stored
 <a href="https://kafi.store.cv"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/kafi-tv.svg" width="49%" alt="Kafi TV — Native Android media app" /></a>
 <a href="https://hafezyquran.xyz"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/hafezy-quran.svg" width="49%" alt="Hafezy Quran — Offline-first Quran app" /></a>
 <a href="https://chipmine.new.tg"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/chip-mine.svg" width="49%" alt="Chip Mine — Web platform" /></a>
-<a href="https://brithdaybox.xyz.ci"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/birthdaybox.svg" width="49%" alt="BirthdayBox — Digital greeting experience" /></a>
+<a href="https://birthdaybox.xyz.ci"><img src="https://raw.githubusercontent.com/Kafi-1/Kafi-1/main/assets/project-showcase/birthdaybox.svg" width="49%" alt="BirthdayBox — Digital greeting experience" /></a>
 
 </div>
 

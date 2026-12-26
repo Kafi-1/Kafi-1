@@ -238,7 +238,7 @@ A selection of projects across web, Android, media, productivity, and creative d
 | **Chip Mine** | Web platform and product development. | [chipmine.new.tg](https://chipmine.new.tg) |
 | **BirthdayBox** | Shareable digital greeting-card experience. | [birthdaybox.xyz.ci](https://birthdaybox.xyz.ci) |
 | **Chilmari E-Shop** | E-commerce storefront and product catalogue project. | [chilmarieshop.top](https://chilmarieshop.top) |
-| **GrabTube** | Media utility application project. | — |
+| [**GrabTube**](https://GrabTube.xyz) | Media utility application project. | [GrabTube.xyz](https://GrabTube.xyz) |
 
 ---
 
